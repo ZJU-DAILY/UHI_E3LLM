@@ -1,0 +1,51 @@
+panel_order,city,rank,feature,feature_label,LIME_importance
+1,Norton Shores,1,pop,Population Density,0.10076289876074339
+1,Norton Shores,2,wind,Average Wind Speed,0.07198650298987744
+1,Norton Shores,3,evi,EVI,0.06892934499661223
+1,Norton Shores,4,precipitation,Precipitation Flux,0.06611909370712915
+1,Norton Shores,5,cloud,Average Cloud Cover,0.06334277355584664
+1,Norton Shores,6,temperature,Average Temperature,0.06102617240125825
+1,Norton Shores,7,ndvi,NDVI,0.06177353722544375
+1,Norton Shores,8,compactness,City Compactness,-0.059643548926791
+1,Norton Shores,9,water,Water Surfaces,0.057702214776322716
+1,Norton Shores,10,latitude,Location,0.05260267138928444
+2,Solna,1,cloud,Average Cloud Cover,0.10294670233781025
+2,Solna,2,solar,Solar Radiation,0.09834692837186433
+2,Solna,3,vapour,Average Vapour Pressure,0.09108789492598598
+2,Solna,4,evi,EVI,0.072321136510148
+2,Solna,5,precipitation,Precipitation Flux,0.06655407856592307
+2,Solna,6,temperature,Average Temperature,0.05983504650083008
+2,Solna,7,snow,Snow Thickness,0.05958915850715084
+2,Solna,8,wind,Average Wind Speed,0.05844153898631111
+2,Solna,9,water,Water Surfaces,-0.05513324319379847
+2,Solna,10,ndvi,NDVI,0.05300927425985475
+3,Wenzhou,1,precipitation,Precipitation Flux,0.13202751533194462
+3,Wenzhou,2,snow,Snow Thickness,0.07783650889147779
+3,Wenzhou,3,pm25,PM2.5 Concentration,0.07496137311292411
+3,Wenzhou,4,built_surface,Built Surface Area,0.06762130117448922
+3,Wenzhou,5,vapour,Average Vapour Pressure,0.06524119687460354
+3,Wenzhou,6,solar,Solar Radiation,0.056038971022260596
+3,Wenzhou,7,cloud,Average Cloud Cover,0.04873656612764901
+3,Wenzhou,8,built_height,Built Height,-0.048444328415622344
+3,Wenzhou,9,ndvi,NDVI,0.04925553853786851
+3,Wenzhou,10,evi,EVI,0.04848439236864171
+4,Madrid,1,solar,Solar Radiation,0.09710693449304589
+4,Madrid,2,precipitation,Precipitation Flux,0.09027654351472002
+4,Madrid,3,cloud,Average Cloud Cover,0.08334156950802032
+4,Madrid,4,pm25,PM2.5 Concentration,0.07154154428866383
+4,Madrid,5,temperature,Average Temperature,0.0644667682710873
+4,Madrid,6,road,Road Surfaces,0.060392889052251104
+4,Madrid,7,evi,EVI,0.05304719368175355
+4,Madrid,8,pop,Population Density,0.05000096550066294
+4,Madrid,9,urbanization_level,Urbanization Level,0.04811989794624046
+4,Madrid,10,residential,Residential,-0.0446847750231513
+5,Delhi,1,precipitation,Precipitation Flux,0.09818341216005266
+5,Delhi,2,evi,EVI,0.09843931527142456
+5,Delhi,3,wind,Average Wind Speed,0.0872994188897835
+5,Delhi,4,water,Water Surfaces,-0.06654612181649831
+5,Delhi,5,vapour,Average Vapour Pressure,0.06438876145207488
+5,Delhi,6,cloud,Average Cloud Cover,0.06008615773118524
+5,Delhi,7,pm25,PM2.5 Concentration,0.056421904620890244
+5,Delhi,8,solar,Solar Radiation,0.05402891717641159
+5,Delhi,9,latitude,Location,-0.05081496727536044
+5,Delhi,10,temperature,Average Temperature,0.049199924938513453

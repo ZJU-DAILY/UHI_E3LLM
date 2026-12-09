@@ -1,0 +1,7 @@
+model,overall_mae
+Qwen-7B,0.183404
+Llama-8B,0.184543
+DeepSeek-R1-Distill-Llama-8B,0.180387
+DeepSeek-R1-Distill-Qwen-7B,0.183972
+DeepSeek-R1-Distill-Qwen-14B,0.188805
+DeepSeek-R1-Distill-Qwen-32B,0.17964

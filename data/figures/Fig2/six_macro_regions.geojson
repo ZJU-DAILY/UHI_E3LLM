@@ -1,0 +1,227 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "region": "NorthAmerica",
+        "label": "North America",
+        "city_count": 296
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -180.0,
+              10.0
+            ],
+            [
+              -30.0,
+              10.0
+            ],
+            [
+              -30.0,
+              85.0
+            ],
+            [
+              -180.0,
+              85.0
+            ],
+            [
+              -180.0,
+              10.0
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region": "LatinAmerica",
+        "label": "Latin America",
+        "city_count": 56
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -180.0,
+              -60.0
+            ],
+            [
+              -30.0,
+              -60.0
+            ],
+            [
+              -30.0,
+              10.0
+            ],
+            [
+              -180.0,
+              10.0
+            ],
+            [
+              -180.0,
+              -60.0
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region": "Africa",
+        "label": "Africa",
+        "city_count": 83
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -30.0,
+              -60.0
+            ],
+            [
+              55.0,
+              -60.0
+            ],
+            [
+              55.0,
+              35.0
+            ],
+            [
+              -30.0,
+              35.0
+            ],
+            [
+              -30.0,
+              -60.0
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region": "Europe",
+        "label": "Europe",
+        "city_count": 179
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -30.0,
+              35.0
+            ],
+            [
+              40.0,
+              35.0
+            ],
+            [
+              40.0,
+              85.0
+            ],
+            [
+              -30.0,
+              85.0
+            ],
+            [
+              -30.0,
+              35.0
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region": "EastAsiaOceania",
+        "label": "East Asia & Oceania",
+        "city_count": 299
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              93.0,
+              -60.0
+            ],
+            [
+              180.0,
+              -60.0
+            ],
+            [
+              180.0,
+              85.0
+            ],
+            [
+              93.0,
+              85.0
+            ],
+            [
+              93.0,
+              -60.0
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region": "SouthCentralWestAsia",
+        "label": "South/Central/West Asia",
+        "city_count": 107
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              93.0,
+              -60.0
+            ],
+            [
+              55.0,
+              -60.0
+            ],
+            [
+              55.0,
+              35.0
+            ],
+            [
+              40.0,
+              35.0
+            ],
+            [
+              40.0,
+              85.0
+            ],
+            [
+              93.0,
+              85.0
+            ],
+            [
+              93.0,
+              35.0
+            ],
+            [
+              93.0,
+              -60.0
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    }
+  ]
+}

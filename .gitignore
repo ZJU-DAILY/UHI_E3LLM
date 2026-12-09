@@ -1,0 +1,33 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Generated experiment artifacts and logs
+outputs/
+logs/
+results_PPO/
+wandb/
+
+# Downloaded base models and trained adapters
+model/
+model_adapters/
+Deepseek8b_Adapters/
+
+# Downloaded Zenodo dataset directories
+data/train/
+data/valid/
+data/city_metrics/
+data/regional_folds/
+data/explanation_samples/
+data/explanation_samples_numeric_list/
+
+# External base-map datasets (see resources/RESOURCES.md)
+resources/koppen_geiger/
+resources/natural_earth/
+
+# Secrets and local OS files
+.env
+*.key
+.DS_Store

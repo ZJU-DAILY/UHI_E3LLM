@@ -1,0 +1,18 @@
+factor,group,number_of_studies
+Urbanization Level,structural,3659
+Urban Land Use,structural,2498
+Population Density,structural,1688
+Area,structural,1189
+Built Height,structural,364
+Location,structural,314
+City Compactness,structural,164
+Built Surface Area,structural,145
+Average Temperature,liquidity,2563
+"NDVI, EVI",liquidity,1247
+Precipitation Flux,liquidity,916
+Solar Radiation,liquidity,686
+Average Wind Speed,liquidity,669
+Average Cloud Cover,liquidity,350
+Average Vapour Pressure,liquidity,324
+PM2.5 Concentration,liquidity,248
+Snow Thickness,liquidity,107

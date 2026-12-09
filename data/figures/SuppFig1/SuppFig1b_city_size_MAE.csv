@@ -1,0 +1,31 @@
+model,city_size,mae
+Qwen-7B,Very Small,0.186566
+Qwen-7B,Small,0.173294
+Qwen-7B,Medium,0.205836
+Qwen-7B,Large,0.126862
+Qwen-7B,Very Large,0.259964
+Llama-8B,Very Small,0.191014
+Llama-8B,Small,0.169739
+Llama-8B,Medium,0.204279
+Llama-8B,Large,0.143805
+Llama-8B,Very Large,0.277065
+DeepSeek-R1-Distill-Llama-8B,Very Small,0.183446
+DeepSeek-R1-Distill-Llama-8B,Small,0.167960
+DeepSeek-R1-Distill-Llama-8B,Medium,0.204026
+DeepSeek-R1-Distill-Llama-8B,Large,0.135656
+DeepSeek-R1-Distill-Llama-8B,Very Large,0.268001
+DeepSeek-R1-Distill-Qwen-7B,Very Small,0.186847
+DeepSeek-R1-Distill-Qwen-7B,Small,0.17221
+DeepSeek-R1-Distill-Qwen-7B,Medium,0.207115
+DeepSeek-R1-Distill-Qwen-7B,Large,0.141439
+DeepSeek-R1-Distill-Qwen-7B,Very Large,0.265643
+DeepSeek-R1-Distill-Qwen-14B,Very Small,0.194567
+DeepSeek-R1-Distill-Qwen-14B,Small,0.175346
+DeepSeek-R1-Distill-Qwen-14B,Medium,0.211735
+DeepSeek-R1-Distill-Qwen-14B,Large,0.143352
+DeepSeek-R1-Distill-Qwen-14B,Very Large,0.27048
+DeepSeek-R1-Distill-Qwen-32B,Very Small,0.186324
+DeepSeek-R1-Distill-Qwen-32B,Small,0.166174
+DeepSeek-R1-Distill-Qwen-32B,Medium,0.201903
+DeepSeek-R1-Distill-Qwen-32B,Large,0.139388
+DeepSeek-R1-Distill-Qwen-32B,Very Large,0.25248
